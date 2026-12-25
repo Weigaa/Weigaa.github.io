@@ -1,36 +1,50 @@
 {
   "basics": {
     "name": "Jia Wei",
-    "label": "Scientist",
+    "label": "Postdoctoral Researcher (Huiyan Scholar)",
     "image": "",
     "email": "weijia4473@gmail.com",
     "phone": "+86 15235339399",
-    "url": "https://https://weigaa.github.io",
-    "summary": "A hard-working researcher of AI systems.",
+    "url": "https://weigaa.github.io",
+    "summary": "Postdoctoral Researcher at Tsinghua University focusing on AI systems, computer architecture, and large language model training/inference optimization.",
     "location": {
-      "address": "Coming soon.",
-      "postalCode": "Coming soon.",
-      "city": "Coming soon.",
-      "countryCode": "China",
-      "region": "Coming soon."
+      "address": "Ziqiang Building, Tsinghua University",
+      "postalCode": "100084",
+      "city": "Beijing",
+      "countryCode": "CN",
+      "region": "Beijing"
     },
     "profiles": [
       {
-        "network": "Coming soon.",
-        "username": "Coming soon.",
-        "url": "Coming soon."
+        "network": "GitHub",
+        "username": "Weigaa",
+        "url": "https://github.com/Weigaa"
       }
     ]
   },
   "work": [
     {
-      "name": "Coming soon.",
-      "position": "Coming soon.",
-      "url": "Coming soon.",
-      "startDate": "2025",
-      "endDate": "",
-      "summary": "Coming soon.",
-      "highlights": ["Relativity"]
+      "name": "Tsinghua University",
+      "position": "Postdoctoral Fellow (Huiyan Scholar)",
+      "url": "https://www.cs.tsinghua.edu.cn/",
+      "startDate": "2025-05-01",
+      "endDate": "2027-04-30",
+      "summary": "Conducting research on AI systems, MoE and RL post-training optimization, and hardware-software co-design with Prof. Xuehai Qian.",
+      "highlights": [
+        "Selected for the Tsinghua University Huiyan Scholar Program (10 fellows university-wide)",
+        "AI Systems & Large Language Model Post-Training Optimization"
+      ]
+    },
+    {
+      "name": "University of Alberta",
+      "position": "Visiting Ph.D. Student",
+      "url": "https://www.ualberta.ca/",
+      "startDate": "2023-06-01",
+      "endDate": "2024-10-01",
+      "summary": "Collaborated with IEEE Life Fellow Prof. Witold Pedrycz on computational intelligence, fuzzy systems, and deep learning optimization.",
+      "highlights": [
+        "Published multiple IEEE Transactions papers (IEEE TC, IEEE TFS, IEEE TETCI)"
+      ]
     }
   ],
   "education": [
@@ -38,20 +52,47 @@
       "institution": "Xi'an Jiaotong University, Xi'an, China",
       "location": "Xi'an, China",
       "url": "https://www.xjtu.edu.cn/",
-      "area": "Computer System",
-      "studyType": "PhD",
-      "startDate": "2021-03-01",
-      "endDate": "2024-12-21",
-      "score": "10",
-      "courses": ["Research On Optimization Methods for Deep Learning"]
+      "area": "Computer Science and Technology",
+      "studyType": "Ph.D.",
+      "startDate": "2019-09-01",
+      "endDate": "2024-12-24",
+      "courses": ["Research on Optimization Methods for Deep Learning"]
+    },
+    {
+      "institution": "Northwest University, Xi'an, China",
+      "location": "Xi'an, China",
+      "url": "https://www.nwu.edu.cn/",
+      "area": "Internet of Things Engineering",
+      "studyType": "B.Eng. / B.Econ.",
+      "startDate": "2015-09-01",
+      "endDate": "2019-06-30"
     }
   ],
   "awards": [
     {
+      "title": "ICML 2026 Silver Reviewer",
+      "date": "2026-06-01",
+      "awarder": "International Conference on Machine Learning (ICML)",
+      "summary": "Recognized for high-quality peer review service."
+    },
+    {
+      "title": "Tsinghua University Huiyan Scholar",
+      "date": "2025-07-05",
+      "awarder": "Tsinghua University",
+      "summary": "Awarded to only 10 postdoctoral fellows across Tsinghua University."
+    },
+    {
       "title": "National Scholarship",
       "date": "2023-10-01",
       "awarder": "Ministry of Education of the People's Republic of China",
-      "summary": "TOP 3 in the School of Computer Science and Technology."}
+      "summary": "Top 3 in the School of Computer Science and Technology, Xi'an Jiaotong University."
+    },
+    {
+      "title": "CVPR 2022 Outstanding Reviewer",
+      "date": "2022-06-01",
+      "awarder": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "summary": "Recognized for outstanding peer review contributions."
+    }
   ],
   "skills": [
     {
@@ -60,11 +101,12 @@
       "icon": "fa-solid fa-hashtag",
       "keywords": [
         "Python",
-        "JAVA",
         "C++",
-        "Pytorch",
+        "Java",
+        "PyTorch",
         "RLHF",
-        "Distributed Learning"
+        "Distributed Learning",
+        "MoE Systems"
       ]
     }
   ],
@@ -82,36 +124,45 @@
   ],
   "interests": [
     {
-      "name": "AI System",
+      "name": "AI Systems",
       "icon": "fa-solid fa-tag",
       "keywords": [
-        "Machine Learning System",
-        "Deep Learning System",
+        "Machine Learning Systems",
+        "Deep Learning Systems",
         "Computer Architecture",
-        "Computer System",
+        "High-Performance Computing",
         "Data Management",
-        "AI Optimization"
+        "LLM Post-Training Optimization"
       ]
     }
   ],
   "references": [
     {
+      "name": "Professor Xuehai Qian",
+      "icon": "fa-solid fa-laptop",
+      "reference": "Tenured Professor at Tsinghua University, Department of Computer Science and Technology."
+    },
+    {
       "name": "Professor Xingjun Zhang",
       "icon": "fa-solid fa-laptop",
-      "reference": "Professor at Xi'an Jiaotong University, Dean of the Computer Science and Technology School."},
+      "reference": "Professor at Xi'an Jiaotong University, Dean of the School of Computer Science and Technology."
+    },
     {
       "name": "Professor Witold Pedrycz",
       "icon": "fa-solid fa-thumbtack",
-      "reference": "Witold Pedrycz (Life Fellow, IEEE) received the M.Sc., Ph.D., and D.Sci. degrees from Silesian University of Technology, Gliwice, Poland, in 1977, 1980, and 1984, respectively.,He is currently a Professor with the Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB, Canada. "}
+      "reference": "Witold Pedrycz (Life Fellow, IEEE) is a Professor with the Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB, Canada."
+    }
   ],
-    "projects": [
+  "projects": [
     {
-      "name": "Democratization Frontier Large Language Model",
-      "summary": "This topic focuses on how to apply joint algorithmic-level (model pruning and quantization, etc.) and system-level (automatic parallelism and dynamic data transfer, etc.) optimizations to achieve the deployment of large language models on low-cost infrastructures.",
-      "highlights": ["I AM LOOKING FOR FUNDINGS ON THIS PROPOSAL","Machine Learning Ssytem", "Algorithm-Architecture Joint Optimization"],
+      "name": "Democratization of Frontier Large Language Models",
+      "summary": "Applying joint algorithmic-level (model pruning, quantization) and system-level (automatic parallelism, dynamic data transfer, MoE/RL post-training) optimizations for efficient deployment and training of large language models.",
+      "highlights": [
+        "Machine Learning Systems",
+        "Algorithm-Architecture Co-Design"
+      ],
       "startDate": "2025",
-      "endDate": "",
-      "url": "https://arxiv.org/abs/2407.00005"
+      "endDate": ""
     }
   ]
 }
