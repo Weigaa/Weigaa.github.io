@@ -1,53 +1,152 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AfB Meeting: A Proactive Meeting Assistant for Democratizing AI Access</title>
-    <link rel="canonical" href="https://weigaa.github.io/afb-meeting/">
-    <meta name="description" content="AfB Meeting connects data-driven meeting proposals, live discussion, and follow-up tasks for small teams. Read the paper and explore the retail case study.">
-    <meta name="citation_title" content="AfB Meeting: A Proactive Meeting Assistant for Democratizing AI Access">
-    <meta name="citation_author" content="Jia Wei">
-    <meta name="citation_author" content="Tianxiang Chen">
-    <meta name="citation_author" content="Yucheng Wang">
-    <meta name="citation_author" content="Jiawei Xie">
-    <meta name="citation_author" content="Xiang Long">
-    <meta name="citation_author" content="Zhifeng Ou">
-    <meta name="citation_author" content="Dapeng Sun">
-    <meta name="citation_author" content="Tongwei Cui">
-    <meta name="citation_author" content="Li Zhao">
-    <meta name="citation_author" content="Xuehai Qian">
-    <meta name="citation_publication_date" content="2026/12/18">
-    <meta name="citation_pdf_url" content="https://weigaa.github.io/assets/pdf/afb-meeting.pdf">
-    <meta property="og:title" content="AfB Meeting: A Proactive Meeting Assistant for Democratizing AI Access">
-    <meta property="og:image" content="https://weigaa.github.io/afb-meeting/system.png">
-    <meta property="og:url" content="https://weigaa.github.io/afb-meeting/">
+    <link rel="canonical" href="https://weigaa.github.io/afb-meeting/" />
+    <meta
+      name="description"
+      content="AfB Meeting connects data-driven meeting proposals, live discussion, and follow-up tasks for small teams. Read the paper and explore the retail case study."
+    />
+    <meta name="citation_title" content="AfB Meeting: A Proactive Meeting Assistant for Democratizing AI Access" />
+    <meta name="citation_author" content="Jia Wei" />
+    <meta name="citation_author" content="Tianxiang Chen" />
+    <meta name="citation_author" content="Yucheng Wang" />
+    <meta name="citation_author" content="Jiawei Xie" />
+    <meta name="citation_author" content="Xiang Long" />
+    <meta name="citation_author" content="Zhifeng Ou" />
+    <meta name="citation_author" content="Dapeng Sun" />
+    <meta name="citation_author" content="Tongwei Cui" />
+    <meta name="citation_author" content="Li Zhao" />
+    <meta name="citation_author" content="Xuehai Qian" />
+    <meta name="citation_publication_date" content="2026/12/18" />
+    <meta name="citation_pdf_url" content="https://weigaa.github.io/assets/pdf/afb-meeting.pdf" />
+    <meta property="og:title" content="AfB Meeting: A Proactive Meeting Assistant for Democratizing AI Access" />
+    <meta property="og:image" content="https://weigaa.github.io/afb-meeting/system.png" />
+    <meta property="og:url" content="https://weigaa.github.io/afb-meeting/" />
     <style>
-      * { box-sizing: border-box; }
-      body { margin: 0; color: #241d30; font: 17px/1.65 system-ui, sans-serif; }
-      nav, main { width: min(100% - 40px, 980px); margin: auto; }
-      nav { display: flex; justify-content: space-between; padding: 20px 0; border-bottom: 1px solid #e6deeb; font-size: 15px; }
-      a { color: #612e92; text-underline-offset: 4px; }
-      nav a { text-decoration: none; font-weight: 600; }
-      nav a:hover { text-decoration: underline; }
-      header { text-align: center; padding: clamp(28px,5vw,60px) 0 24px; }
-      h1, h2 { font-family: Georgia, serif; line-height: 1.13; text-wrap: balance; }
-      h1 { font-size: clamp(31px,5vw,53px); letter-spacing: -.025em; max-width: 920px; margin: 12px auto 24px; }
-      h1 strong { color: #612e92; }
-      .names { max-width: 770px; margin: auto; text-wrap: balance; }
-      span { white-space: nowrap; }
-      sup { color: #612e92; font-size: .68em; margin: 0 2px; }
-      .affiliations, small, figcaption { color: #635870; font-size: 15px; }
-      .affiliations { margin: 10px 0 26px; }
-      .paper { display: inline-block; background: #602b88; color: white; padding: 11px 24px; border-radius: 7px; text-decoration: none; font-weight: 600; margin: 4px 12px; }
-      .paper:hover { background: #421862; }
-      header a + a { display: inline-block; padding: 10px; }
-      article { max-width: 770px; margin: auto; padding-bottom: 60px; }
-      h2 { font-size: 30px; margin: 32px 0 14px; }
-      figure { margin: 22px auto 38px; padding-top: 30px; border-top: 1px solid #e6deeb; }
-      img { display: block; width: 100%; height: auto; }
-      figcaption { text-align: center; margin-top: 14px; }
-      pre { font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; padding: 20px; background: #f7f4fa; }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #241d30;
+        font:
+          17px/1.65 system-ui,
+          sans-serif;
+      }
+      nav,
+      main {
+        width: min(100% - 40px, 980px);
+        margin: auto;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 0;
+        border-bottom: 1px solid #e6deeb;
+        font-size: 15px;
+      }
+      a {
+        color: #612e92;
+        text-underline-offset: 4px;
+      }
+      nav a {
+        text-decoration: none;
+        font-weight: 600;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      header {
+        text-align: center;
+        padding: clamp(28px, 5vw, 60px) 0 24px;
+      }
+      h1,
+      h2 {
+        font-family: Georgia, serif;
+        line-height: 1.13;
+        text-wrap: balance;
+      }
+      h1 {
+        font-size: clamp(31px, 5vw, 53px);
+        letter-spacing: -0.025em;
+        max-width: 920px;
+        margin: 12px auto 24px;
+      }
+      h1 strong {
+        color: #612e92;
+      }
+      .names {
+        max-width: 770px;
+        margin: auto;
+        text-wrap: balance;
+      }
+      span {
+        white-space: nowrap;
+      }
+      sup {
+        color: #612e92;
+        font-size: 0.68em;
+        margin: 0 2px;
+      }
+      .affiliations,
+      small,
+      figcaption {
+        color: #635870;
+        font-size: 15px;
+      }
+      .affiliations {
+        margin: 10px 0 26px;
+      }
+      .paper {
+        display: inline-block;
+        background: #602b88;
+        color: white;
+        padding: 11px 24px;
+        border-radius: 7px;
+        text-decoration: none;
+        font-weight: 600;
+        margin: 4px 12px;
+      }
+      .paper:hover {
+        background: #421862;
+      }
+      header a + a {
+        display: inline-block;
+        padding: 10px;
+      }
+      article {
+        max-width: 770px;
+        margin: auto;
+        padding-bottom: 60px;
+      }
+      h2 {
+        font-size: 30px;
+        margin: 32px 0 14px;
+      }
+      figure {
+        margin: 22px auto 38px;
+        padding-top: 30px;
+        border-top: 1px solid #e6deeb;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      figcaption {
+        text-align: center;
+        margin-top: 14px;
+      }
+      pre {
+        font-size: 14px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        padding: 20px;
+        background: #f7f4fa;
+      }
     </style>
   </head>
   <body>
@@ -56,21 +155,56 @@
       <header>
         <small>Preprint &nbsp;·&nbsp; December 18, 2026</small>
         <h1><strong>AfB Meeting:</strong> A Proactive Meeting Assistant for Democratizing AI Access</h1>
-        <p class="names"><span>Jia Wei<sup>1</sup></span>, <span>Tianxiang Chen<sup>1</sup></span>, <span>Yucheng Wang<sup>1</sup></span>, <span>Jiawei Xie<sup>2</sup></span>, <span>Xiang Long<sup>2</sup></span>, <span>Zhifeng Ou<sup>2</sup></span>, <span>Dapeng Sun<sup>2</sup></span>, <span>Tongwei Cui<sup>2</sup></span>, <span>Li Zhao<sup>2</sup></span>, <span>Xuehai Qian<sup>1</sup></span></p>
+        <p class="names">
+          <span>Jia Wei<sup>1</sup></span
+          >, <span>Tianxiang Chen<sup>1</sup></span
+          >, <span>Yucheng Wang<sup>1</sup></span
+          >, <span>Jiawei Xie<sup>2</sup></span
+          >, <span>Xiang Long<sup>2</sup></span
+          >, <span>Zhifeng Ou<sup>2</sup></span
+          >, <span>Dapeng Sun<sup>2</sup></span
+          >, <span>Tongwei Cui<sup>2</sup></span
+          >, <span>Li Zhao<sup>2</sup></span
+          >, <span>Xuehai Qian<sup>1</sup></span>
+        </p>
         <p class="affiliations"><sup>1</sup>Tsinghua University &nbsp; <sup>2</sup>Xiong'an Qihang Artificial Intelligence Co., Ltd.</p>
-        <a class="paper" href="/assets/pdf/afb-meeting.pdf">Read paper (PDF)</a>
+        <a class="paper" href="../assets/pdf/afb-meeting.pdf">Read paper (PDF)</a>
         <a href="#citation">Cite this paper</a>
       </header>
       <figure>
-        <a href="system.png"><img src="system.png" alt="AfB Meeting checks evidence and cost before proposing a meeting, records decisions during discussion, and links confirmed tasks to reminders and drafts for review."></a>
+        <a href="system.png"
+          ><img
+            src="system.png"
+            alt="AfB Meeting checks evidence and cost before proposing a meeting, records decisions during discussion, and links confirmed tasks to reminders and drafts for review."
+        /></a>
         <figcaption>AfB Meeting system architecture. Select the figure to enlarge it. Artwork credits appear in the paper.</figcaption>
       </figure>
       <article>
         <h2>Abstract</h2>
-        <p>AI has transformed how people work and produce value, yet high cost and technical barriers keep frontier capabilities concentrated in well-resourced organizations. Democratizing AI is therefore essential, and team meetings offer a practical entry point where organizations of any size coordinate and make decisions. Existing meeting workflows typically disconnect pre-meeting analysis, live discussion, and post-meeting follow-up, causing teams to miss urgent issues, overlook key input, or leave agreed actions unfinished. We present AfB Meeting (AI for Business Meeting), a proactive assistant with human-in-the-loop confirmation that unifies these stages into one traceable workflow. Before a meeting, it monitors authorized records to decide whether to wait, send a brief, or propose a meeting with a role-aware agenda. During and after discussion, it guides dialogue around open questions under timing controls and converts confirmed decisions into tracked tasks, reminders, and reviewable drafts. In a multi-agent simulation grounded in real operational data, AfB Meeting generated a cost-justified agenda and preserved emergent discussion constraints across auditable minutes and verified tasks at low setup and runtime cost. Our work offers a practical, human-controlled blueprint for proactive meeting assistance, democratizing end-to-end decision support without enterprise engineering overhead.</p>
+        <p>
+          AI has transformed how people work and produce value, yet high cost and technical barriers keep frontier capabilities concentrated in
+          well-resourced organizations. Democratizing AI is therefore essential, and team meetings offer a practical entry point where organizations
+          of any size coordinate and make decisions. Existing meeting workflows typically disconnect pre-meeting analysis, live discussion, and
+          post-meeting follow-up, causing teams to miss urgent issues, overlook key input, or leave agreed actions unfinished. We present AfB Meeting
+          (AI for Business Meeting), a proactive assistant with human-in-the-loop confirmation that unifies these stages into one traceable workflow.
+          Before a meeting, it monitors authorized records to decide whether to wait, send a brief, or propose a meeting with a role-aware agenda.
+          During and after discussion, it guides dialogue around open questions under timing controls and converts confirmed decisions into tracked
+          tasks, reminders, and reviewable drafts. In a multi-agent simulation grounded in real operational data, AfB Meeting generated a
+          cost-justified agenda and preserved emergent discussion constraints across auditable minutes and verified tasks at low setup and runtime
+          cost. Our work offers a practical, human-controlled blueprint for proactive meeting assistance, democratizing end-to-end decision support
+          without enterprise engineering overhead.
+        </p>
         <h2>A retail decision in practice</h2>
-        <p>Should a store display hot drinks near the entrance on a cold Saturday? In a simulation grounded in real store records, three AI agents played the manager, inventory lead, and frontline worker. The frontline agent reported that a proposed table would leave only 52 cm of aisle space. The manager withdrew the proposal 76 seconds later.</p>
-        <p>The revised plan limited the display to 30 × 20 cm behind the checkout. That limit carried through to three assignments covering placement photos, a layout sketch, and an on-site check. The study traced all 12 confirmed tasks to the discussion. Actual sales and task completion were outside the simulation.</p>
+        <p>
+          Should a store display hot drinks near the entrance on a cold Saturday? In a simulation grounded in real store records, three AI agents
+          played the manager, inventory lead, and frontline worker. The frontline agent reported that a proposed table would leave only 52 cm of aisle
+          space. The manager withdrew the proposal 76 seconds later.
+        </p>
+        <p>
+          The revised plan limited the display to 30 × 20 cm behind the checkout. That limit carried through to three assignments covering placement
+          photos, a layout sketch, and an on-site check. The study traced all 12 confirmed tasks to the discussion. Actual sales and task completion
+          were outside the simulation.
+        </p>
         <h2 id="citation">BibTeX</h2>
         <pre><code>@misc{wei2026afb,
   title = {{AfB Meeting}: A Proactive Meeting Assistant for Democratizing {AI} Access},
