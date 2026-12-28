@@ -23,7 +23,7 @@
     <meta name="citation_publication_date" content="2026/12/18" />
     <meta name="citation_pdf_url" content="https://weigaa.github.io/assets/pdf/afb-meeting.pdf" />
     <meta property="og:title" content="AfB Meeting: A Proactive Meeting Assistant for Democratizing AI Access" />
-    <meta property="og:image" content="https://weigaa.github.io/afb-meeting/system.png" />
+    <meta property="og:image" content="https://weigaa.github.io/afb-meeting/poster.jpg" />
     <meta property="og:url" content="https://weigaa.github.io/afb-meeting/" />
     <style>
       * {
@@ -131,10 +131,23 @@
         padding-top: 30px;
         border-top: 1px solid #e6deeb;
       }
-      img {
+      img,
+      video {
         display: block;
         width: 100%;
         height: auto;
+      }
+      #demo {
+        max-width: 840px;
+        margin: 8px auto 38px;
+        padding: 0;
+        border: 0;
+        scroll-margin-top: 20px;
+      }
+      video {
+        aspect-ratio: 16 / 9;
+        background: #19151f;
+        border-radius: 10px;
       }
       figcaption {
         text-align: center;
@@ -169,8 +182,26 @@
         </p>
         <p class="affiliations"><sup>1</sup>Tsinghua University &nbsp; <sup>2</sup>Xiong'an Qihang Artificial Intelligence Co., Ltd.</p>
         <a class="paper" href="../assets/pdf/afb-meeting.pdf">Read paper (PDF)</a>
+        <a href="#demo">Watch demo (1:40)</a>
         <a href="#citation">Cite this paper</a>
       </header>
+      <figure id="demo">
+        <video
+          controls
+          playsinline
+          preload="none"
+          poster="poster.jpg"
+          width="1280"
+          height="720"
+          aria-label="AfB Meeting retail case study in Mandarin"
+        >
+          <source src="demo.mp4" type="video/mp4" />
+          <a href="demo.mp4">Open the video</a>
+        </video>
+        <figcaption>
+          <span lang="zh">五点以后的姜茶</span> · A dramatization of the retail simulation in Mandarin · <a href="demo.mp4" download>Download MP4</a>
+        </figcaption>
+      </figure>
       <figure>
         <a href="system.png"
           ><img
